@@ -35,7 +35,6 @@
     <string name="opml_imported">%1$d nye feeder importert</string>
     <string name="opml_import_none">Fant ingen nye feeder i den filen</string>
     <string name="opml_import_failed">Kunne ikke lese den OPML-filen</string>
-    <string name="opml_import_limited">%1$d feeder importert. Gratisversjonen er begrenset til %2$d — få Pro for ubegrenset.</string>
 
     <string name="sort_by">Sorter:</string>
     <string name="filter_by">Kilde:</string>
@@ -91,6 +90,8 @@
     <string name="setting_push_sub">Vis et varsel når bakgrunnsoppdateringen finner nye artikler</string>
     <string name="setting_interval">Oppdateringsintervall</string>
     <string name="setting_about">Om denne appen</string>
+    <string name="setting_donate">Doner</string>
+    <string name="setting_donate_sub">Støtt denne appen eller gode formål: https://bugfish.eu/donate</string>
     <string name="notif_permission_needed">Tillat varsler for å motta varsler om nye artikler</string>
 
     <string name="channel_new_items">Nye artikler</string>
@@ -104,6 +105,7 @@
     <string name="privacy">Personvern</string>
 
     <string name="about_app_tagline">En ren og avansert RSS-leser.</string>
+    <string name="about_ai_note">Denne appen er i sin helhet kodet av KI. Den kan inneholde skjulte feil eller sikkerhetsproblemer, så ta sikkerhetskopi av viktige data.</string>
     <string name="about_version">Versjon %1$s</string>
     <string name="about_developer_header">Utvikler</string>
 
@@ -114,10 +116,6 @@
     <string name="blocked_link">Denne lenken ble blokkert for din sikkerhet</string>
     <string name="web_load_error">Kunne ikke laste siden</string>
 
-    <string name="pro_dialog_title">Oppgrader til Pro</string>
-    <string name="pro_dialog_message">Gratisversjonen er begrenset til %1$d kilder.\n\nFå \"RSS Reader Advanced Pro\" på Google Play for ubegrensede kilder.</string>
-    <string name="pro_get">Få Pro</string>
-    <string name="pro_later">Ikke nå</string>
 
     <string name="cd_favorite">Favoritt</string>
     <string name="cd_add">Legg til kilde</string>

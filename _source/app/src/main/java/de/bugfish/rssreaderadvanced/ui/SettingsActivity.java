@@ -10,6 +10,7 @@ import android.widget.ArrayAdapter;
 import android.widget.Spinner;
 import android.widget.Toast;
 
+import androidx.activity.EdgeToEdge;
 import androidx.activity.result.ActivityResultLauncher;
 import androidx.activity.result.contract.ActivityResultContracts;
 import androidx.annotation.Nullable;
@@ -20,6 +21,7 @@ import com.google.android.material.materialswitch.MaterialSwitch;
 
 import de.bugfish.rssreaderadvanced.R;
 import de.bugfish.rssreaderadvanced.util.Prefs;
+import de.bugfish.rssreaderadvanced.util.Web;
 import de.bugfish.rssreaderadvanced.work.RefreshScheduler;
 
 public class SettingsActivity extends AppCompatActivity {
@@ -45,6 +47,7 @@ public class SettingsActivity extends AppCompatActivity {
     @Override
     protected void onCreate(@Nullable Bundle savedInstanceState) {
         super.onCreate(savedInstanceState);
+        EdgeToEdge.enable(this);
         setContentView(R.layout.activity_settings);
         prefs = new Prefs(this);
 
@@ -98,6 +101,8 @@ public class SettingsActivity extends AppCompatActivity {
         setupIntervalSpinner();
         updateAutoRefreshDependents(prefs.isAutoRefresh());
 
+        findViewById(R.id.row_donate).setOnClickListener(v ->
+                Web.openExternally(this, getString(R.string.donate_url)));
         findViewById(R.id.row_about).setOnClickListener(v ->
                 startActivity(new Intent(this, AboutActivity.class)));
     }

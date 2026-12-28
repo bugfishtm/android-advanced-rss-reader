@@ -27,7 +27,7 @@ Open the store page on your device, download the APK and open it to install the 
 [Open the store page](https://store.suitefish.com/item.php?id=8){.md-button}
 
 !!! note
-    The store provides the unlimited **Pro** build. It has its own App-ID (`de.bugfish.rssreaderadvanced.pro`), so it installs next to the free (Lite) build instead of replacing it, and store updates only apply to the Pro build.
+    Since version 1.0.2 there is only one version, and every feature is included. The former free (Lite) version is no longer updated. To switch, export your feeds (OPML) in the Lite app, import them in this app, and uninstall the Lite app.
 
 -----------------
 

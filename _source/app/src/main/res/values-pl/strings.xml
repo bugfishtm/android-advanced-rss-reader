@@ -35,7 +35,6 @@
     <string name="opml_imported">Zaimportowano nowe kanały: %1$d</string>
     <string name="opml_import_none">Nie znaleziono nowych kanałów w tym pliku</string>
     <string name="opml_import_failed">Nie można odczytać tego pliku OPML</string>
-    <string name="opml_import_limited">Zaimportowano kanały: %1$d. Wersja darmowa jest ograniczona do %2$d — kup Pro, aby mieć bez limitu.</string>
 
     <string name="sort_by">Sortuj:</string>
     <string name="filter_by">Źródło:</string>
@@ -91,6 +90,8 @@
     <string name="setting_push_sub">Pokaż powiadomienie, gdy odświeżanie w tle znajdzie nowe artykuły</string>
     <string name="setting_interval">Częstotliwość odświeżania</string>
     <string name="setting_about">O tej aplikacji</string>
+    <string name="setting_donate">Darowizna</string>
+    <string name="setting_donate_sub">Wesprzyj tę aplikację lub dobre cele: https://bugfish.eu/donate</string>
     <string name="notif_permission_needed">Zezwól na powiadomienia, aby otrzymywać alerty o nowych artykułach</string>
 
     <string name="channel_new_items">Nowe artykuły</string>
@@ -106,6 +107,7 @@
     <string name="privacy">Prywatność</string>
 
     <string name="about_app_tagline">Przejrzysty, zaawansowany czytnik RSS.</string>
+    <string name="about_ai_note">Ta aplikacja została w całości zaprogramowana przez AI. Może zawierać ukryte błędy lub luki w zabezpieczeniach, dlatego twórz kopie zapasowe ważnych danych.</string>
     <string name="about_version">Wersja %1$s</string>
     <string name="about_developer_header">Deweloper</string>
 
@@ -116,10 +118,6 @@
     <string name="blocked_link">Ten link został zablokowany dla Twojego bezpieczeństwa</string>
     <string name="web_load_error">Nie można załadować strony</string>
 
-    <string name="pro_dialog_title">Przejdź na Pro</string>
-    <string name="pro_dialog_message">Wersja darmowa jest ograniczona do %1$d źródeł.\n\nPobierz „RSS Reader Advanced Pro” w Google Play, aby mieć źródła bez limitu.</string>
-    <string name="pro_get">Kup Pro</string>
-    <string name="pro_later">Nie teraz</string>
 
     <string name="cd_favorite">Ulubiony</string>
     <string name="cd_add">Dodaj źródło</string>

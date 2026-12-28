@@ -38,7 +38,6 @@
     <string name="opml_imported">%1$d novo(s) feed(s) importado(s)</string>
     <string name="opml_import_none">Nenhum feed novo encontrado nesse ficheiro</string>
     <string name="opml_import_failed">Não foi possível ler esse ficheiro OPML</string>
-    <string name="opml_import_limited">%1$d feed(s) importado(s). A versão gratuita está limitada a %2$d — obtenha o Pro para feeds ilimitados.</string>
 
     <!-- All items -->
     <string name="sort_by">Ordenar:</string>
@@ -99,6 +98,8 @@
     <string name="setting_push_sub">Mostrar uma notificação quando a atualização em segundo plano encontrar novos artigos</string>
     <string name="setting_interval">Intervalo de atualização</string>
     <string name="setting_about">Sobre esta app</string>
+    <string name="setting_donate">Doar</string>
+    <string name="setting_donate_sub">Apoie este app ou boas causas: https://bugfish.eu/donate</string>
     <string name="notif_permission_needed">Permita as notificações para receber alertas de novos artigos</string>
 
     <!-- Notifications -->
@@ -115,6 +116,7 @@
 
     <!-- About -->
     <string name="about_app_tagline">Um leitor de RSS limpo e avançado.</string>
+    <string name="about_ai_note">Este app foi totalmente programado por IA. Ele pode conter erros ou problemas de segurança ocultos, por isso faça backup dos dados importantes.</string>
     <string name="about_version">Versão %1$s</string>
     <string name="about_developer_header">Programador</string>
 
@@ -125,12 +127,6 @@
     <string name="offline_validate">Está offline — ligue-se à Internet para adicionar um feed</string>
     <string name="blocked_link">Este link foi bloqueado para sua segurança</string>
     <string name="web_load_error">Não foi possível carregar a página</string>
-
-    <!-- Pro upgrade -->
-    <string name="pro_dialog_title">Atualizar para Pro</string>
-    <string name="pro_dialog_message">A versão gratuita está limitada a %1$d fontes.\n\nObtenha o \"RSS Reader Advanced Pro\" no Google Play para fontes ilimitadas.</string>
-    <string name="pro_get">Obter Pro</string>
-    <string name="pro_later">Agora não</string>
 
     <!-- content descriptions -->
     <string name="cd_favorite">Favorito</string>

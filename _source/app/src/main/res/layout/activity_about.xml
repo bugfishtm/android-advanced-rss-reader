@@ -59,6 +59,16 @@
                 android:text="@string/about_app_tagline"
                 android:textAppearance="?attr/textAppearanceBodyMedium" />
 
+            <TextView
+                android:id="@+id/ai_note"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="12dp"
+                android:gravity="center"
+                android:text="@string/about_ai_note"
+                android:textAppearance="?attr/textAppearanceBodySmall"
+                android:textColor="?android:attr/textColorSecondary" />
+
             <View
                 android:layout_width="match_parent"
                 android:layout_height="1dp"
@@ -93,7 +103,6 @@
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
                 android:layout_marginTop="12dp"
-                android:autoLink="email"
                 android:text="@string/about_contact"
                 android:textAppearance="?attr/textAppearanceBodyMedium" />
 

@@ -1,3 +1,7 @@
+!!! warning "This software is fully AI-coded"
+
+    AI makes new features and fixes possible faster, but the code may contain hidden bugs or security problems. Please test it before you rely on it and keep backups of important data.
+
 # RSS Reader Advanced
 
 A clean, modern Android RSS/Atom feed reader with favorites, search, and background refresh.
@@ -7,7 +11,7 @@ A clean, modern Android RSS/Atom feed reader with favorites, search, and backgro
 ## Introduction
 
 
-RSS Reader Advanced is a ready-to-use Android Studio project designed to deliver a fast, clean RSS/Atom feed reader. The app lets you subscribe to any number of feeds as sources, browse every article in one combined list, star items as favorites, and search across your articles. It also includes handy extras such as OPML import/export, mark-all-as-read, predefined feeds to get started quickly, background refresh with notifications, dark mode, and localization into many languages. From a single codebase it builds two product flavours — a free (Lite) build and an unlimited Pro build — which you can compile into finished `.apk` files. All you need is Android Studio installed on your system, and you can quickly make the necessary changes.
+RSS Reader Advanced is a ready-to-use Android Studio project designed to deliver a fast, clean RSS/Atom feed reader. The app lets you subscribe to any number of feeds as sources, browse every article in one combined list, star items as favorites, and search across your articles. It also includes handy extras such as OPML import/export, mark-all-as-read, predefined feeds to get started quickly, background refresh with notifications, dark mode, and localization into many languages. There is a single version, and every feature is included. All you need is Android Studio installed on your system, and you can quickly make the necessary changes.
 
 ### Installation and Updates
 
@@ -19,8 +23,8 @@ You don't need to compile the project to use the app. RSS Reader Advanced is ava
 
 ### Modifications
 
-   - Open the `AppConfig.java` file located at `app/src/main/java/de/bugfish/rssreaderadvanced/`.
-   - Adjust the build switches, such as the free/pro source limit, to fit your needs.
+   - Open the `strings.xml` file located at `app/src/main/res/values/`.
+   - Adjust the app name, texts and developer information to fit your needs.
 
    - Replace the default app image by updating the image files located in `app/src/main/res/`.
 

@@ -38,7 +38,6 @@
     <string name="opml_imported">%1$d fuente(s) nueva(s) importada(s)</string>
     <string name="opml_import_none">No se encontraron fuentes nuevas en ese archivo</string>
     <string name="opml_import_failed">No se pudo leer ese archivo OPML</string>
-    <string name="opml_import_limited">%1$d fuente(s) importada(s). La versión gratuita está limitada a %2$d — obtén Pro para tener fuentes ilimitadas.</string>
 
     <!-- All items -->
     <string name="sort_by">Ordenar:</string>
@@ -99,6 +98,8 @@
     <string name="setting_push_sub">Mostrar una notificación cuando la actualización en segundo plano encuentre nuevos artículos</string>
     <string name="setting_interval">Intervalo de actualización</string>
     <string name="setting_about">Acerca de esta app</string>
+    <string name="setting_donate">Donar</string>
+    <string name="setting_donate_sub">Apoya esta app o buenas causas: https://bugfish.eu/donate</string>
     <string name="notif_permission_needed">Permite las notificaciones para recibir avisos de nuevos artículos</string>
 
     <!-- Notifications -->
@@ -115,6 +116,7 @@
 
     <!-- About -->
     <string name="about_app_tagline">Un lector RSS limpio y avanzado.</string>
+    <string name="about_ai_note">Esta app ha sido programada íntegramente con IA. Puede contener errores o problemas de seguridad ocultos, así que haz copias de seguridad de los datos importantes.</string>
     <string name="about_version">Versión %1$s</string>
     <string name="about_developer_header">Desarrollador</string>
 
@@ -125,12 +127,6 @@
     <string name="offline_validate">Estás sin conexión: conéctate a Internet para añadir una fuente</string>
     <string name="blocked_link">Este enlace se bloqueó por tu seguridad</string>
     <string name="web_load_error">No se pudo cargar la página</string>
-
-    <!-- Pro upgrade -->
-    <string name="pro_dialog_title">Cambiar a Pro</string>
-    <string name="pro_dialog_message">La versión gratuita está limitada a %1$d fuentes.\n\nConsigue «RSS Reader Advanced Pro» en Google Play para fuentes ilimitadas.</string>
-    <string name="pro_get">Obtener Pro</string>
-    <string name="pro_later">Ahora no</string>
 
     <!-- content descriptions -->
     <string name="cd_favorite">Favorito</string>

@@ -35,7 +35,6 @@
     <string name="opml_imported">%1$d uutta syötettä tuotu</string>
     <string name="opml_import_none">Tiedostosta ei löytynyt uusia syötteitä</string>
     <string name="opml_import_failed">OPML-tiedostoa ei voitu lukea</string>
-    <string name="opml_import_limited">%1$d syötettä tuotu. Ilmaisversio on rajoitettu %2$d syötteeseen — hanki Pro rajattomaan käyttöön.</string>
 
     <string name="sort_by">Lajittele:</string>
     <string name="filter_by">Lähde:</string>
@@ -91,6 +90,8 @@
     <string name="setting_push_sub">Näytä ilmoitus, kun taustapäivitys löytää uusia artikkeleita</string>
     <string name="setting_interval">Päivitysväli</string>
     <string name="setting_about">Tietoja tästä sovelluksesta</string>
+    <string name="setting_donate">Lahjoita</string>
+    <string name="setting_donate_sub">Tue tätä sovellusta tai hyväntekeväisyyttä: https://bugfish.eu/donate</string>
     <string name="notif_permission_needed">Salli ilmoitukset saadaksesi uusia artikkeleita koskevia hälytyksiä</string>
 
     <string name="channel_new_items">Uudet artikkelit</string>
@@ -104,6 +105,7 @@
     <string name="privacy">Tietosuoja</string>
 
     <string name="about_app_tagline">Selkeä ja edistynyt RSS-lukija.</string>
+    <string name="about_ai_note">Tämä sovellus on kokonaan tekoälyn ohjelmoima. Siinä voi olla piileviä virheitä tai tietoturvaongelmia, joten varmuuskopioi tärkeät tiedot.</string>
     <string name="about_version">Versio %1$s</string>
     <string name="about_developer_header">Kehittäjä</string>
 
@@ -114,10 +116,6 @@
     <string name="blocked_link">Tämä linkki estettiin turvallisuutesi vuoksi</string>
     <string name="web_load_error">Sivua ei voitu ladata</string>
 
-    <string name="pro_dialog_title">Päivitä Pro-versioon</string>
-    <string name="pro_dialog_message">Ilmaisversio on rajoitettu %1$d lähteeseen.\n\nHanki \"RSS Reader Advanced Pro\" Google Playstä rajattomiin lähteisiin.</string>
-    <string name="pro_get">Hanki Pro</string>
-    <string name="pro_later">Ei nyt</string>
 
     <string name="cd_favorite">Suosikki</string>
     <string name="cd_add">Lisää lähde</string>

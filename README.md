@@ -1,8 +1,11 @@
+> [!WARNING]
+> **This software is fully AI-coded.** AI makes new features and fixes possible faster, but the code may contain hidden bugs or security problems. Please test it before you rely on it and keep backups of important data.
+
 # RSS Reader Advanced
 
 ## 🔍 Overview
 
-RSS Reader Advanced is a clean, modern Android RSS/Atom feed reader built as a ready-to-use Android Studio project. It lets you subscribe to any number of feeds, organize them as sources, browse all articles in one place, and keep your favorite items for later. It ships with handy extras like OPML import/export, article search, mark-all-as-read, background refresh with notifications, predefined feeds to get started quickly, dark mode, and localization into many languages. The project builds from a single codebase into two product flavours — a free (Lite) build and an unlimited Pro build. All you need is Android Studio installed on your system, and you can quickly make the necessary changes.
+RSS Reader Advanced is a clean, modern Android RSS/Atom feed reader built as a ready-to-use Android Studio project. It lets you subscribe to any number of feeds, organize them as sources, browse all articles in one place, and keep your favorite items for later. It ships with handy extras like OPML import/export, article search, mark-all-as-read, background refresh with notifications, predefined feeds to get started quickly, dark mode, and localization into many languages. There is a single version, and every feature is included. All you need is Android Studio installed on your system, and you can quickly make the necessary changes.
 
 > [!TIP]
 > No new features are currently planned for this project. However, users are welcome to create issues or feature requests, which will be reviewed and responded to within 1–3 weeks.
@@ -19,7 +22,7 @@ You don't need to compile the project to use the app. RSS Reader Advanced is ava
 Android asks you to allow installs from this source the first time, and to confirm each installation or update.
 
 > [!NOTE]
-> The store provides the unlimited **Pro** build. It has its own App-ID (`de.bugfish.rssreaderadvanced.pro`), so it installs next to the free (Lite) build instead of replacing it, and store updates only apply to the Pro build.
+> Since version 1.0.2 there is only one version, and every feature is included. The former free (Lite) version is no longer updated. To switch, export your feeds (OPML) in the Lite app, import them in this app, and uninstall the Lite app.
 
 ### Requirements for Compilation
 
@@ -29,8 +32,8 @@ This software is developed using Android Studio, and we recommend using this dev
 
 To customize the app for your specific needs, follow these steps:
 
-1. Adjust the app configuration and build switches (such as the free/pro limits) in the following file:
-   "app\src\main\java\de\bugfish\rssreaderadvanced\AppConfig.java"
+1. Adjust the app name, texts and developer information in the following file (translations are in the `values-*` folders next to it):
+   "app\src\main\res\values\strings.xml"
 
 2. If necessary, replace the default app image by replacing the image files located in:
    "app\src\main\res/"

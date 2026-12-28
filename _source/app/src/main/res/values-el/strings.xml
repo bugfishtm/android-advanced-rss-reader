@@ -35,7 +35,6 @@
     <string name="opml_imported">Εισήχθησαν %1$d νέες ροές</string>
     <string name="opml_import_none">Δεν βρέθηκαν νέες ροές σε αυτό το αρχείο</string>
     <string name="opml_import_failed">Δεν ήταν δυνατή η ανάγνωση αυτού του αρχείου OPML</string>
-    <string name="opml_import_limited">Εισήχθησαν %1$d ροές. Η δωρεάν έκδοση περιορίζεται σε %2$d — αποκτήστε Pro για απεριόριστες.</string>
 
     <string name="sort_by">Ταξινόμηση:</string>
     <string name="filter_by">Πηγή:</string>
@@ -91,6 +90,8 @@
     <string name="setting_push_sub">Εμφάνιση ειδοποίησης όταν η ανανέωση στο παρασκήνιο βρίσκει νέα άρθρα</string>
     <string name="setting_interval">Διάστημα ανανέωσης</string>
     <string name="setting_about">Σχετικά με αυτή την εφαρμογή</string>
+    <string name="setting_donate">Δωρεά</string>
+    <string name="setting_donate_sub">Υποστηρίξτε αυτή την εφαρμογή ή καλούς σκοπούς: https://bugfish.eu/donate</string>
     <string name="notif_permission_needed">Επιτρέψτε τις ειδοποιήσεις για να λαμβάνετε ειδοποιήσεις για νέα άρθρα</string>
 
     <string name="channel_new_items">Νέα άρθρα</string>
@@ -104,6 +105,7 @@
     <string name="privacy">Απόρρητο</string>
 
     <string name="about_app_tagline">Ένα καθαρό και προηγμένο πρόγραμμα ανάγνωσης RSS.</string>
+    <string name="about_ai_note">Αυτή η εφαρμογή έχει προγραμματιστεί εξ ολοκλήρου από ΤΝ. Μπορεί να περιέχει κρυφά σφάλματα ή προβλήματα ασφαλείας, οπότε κρατάτε αντίγραφα ασφαλείας των σημαντικών δεδομένων.</string>
     <string name="about_version">Έκδοση %1$s</string>
     <string name="about_developer_header">Προγραμματιστής</string>
 
@@ -114,10 +116,6 @@
     <string name="blocked_link">Αυτός ο σύνδεσμος αποκλείστηκε για την ασφάλειά σας</string>
     <string name="web_load_error">Δεν ήταν δυνατή η φόρτωση της σελίδας</string>
 
-    <string name="pro_dialog_title">Αναβάθμιση σε Pro</string>
-    <string name="pro_dialog_message">Η δωρεάν έκδοση περιορίζεται σε %1$d πηγές.\n\nΑποκτήστε το \"RSS Reader Advanced Pro\" στο Google Play για απεριόριστες πηγές.</string>
-    <string name="pro_get">Απόκτηση Pro</string>
-    <string name="pro_later">Όχι τώρα</string>
 
     <string name="cd_favorite">Αγαπημένο</string>
     <string name="cd_add">Προσθήκη πηγής</string>

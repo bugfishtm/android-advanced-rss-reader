@@ -38,7 +38,6 @@
     <string name="opml_imported">%1$d neue(r) Feed(s) importiert</string>
     <string name="opml_import_none">Keine neuen Feeds in dieser Datei gefunden</string>
     <string name="opml_import_failed">OPML-Datei konnte nicht gelesen werden</string>
-    <string name="opml_import_limited">%1$d Feed(s) importiert. Die kostenlose Version ist auf %2$d begrenzt — hol dir Pro für unbegrenzte Quellen.</string>
 
     <!-- All items -->
     <string name="sort_by">Sortieren:</string>
@@ -99,6 +98,8 @@
     <string name="setting_push_sub">Eine Benachrichtigung anzeigen, wenn die Hintergrundaktualisierung neue Artikel findet</string>
     <string name="setting_interval">Aktualisierungsintervall</string>
     <string name="setting_about">Über diese App</string>
+    <string name="setting_donate">Spenden</string>
+    <string name="setting_donate_sub">Unterstütze diese App oder gute Zwecke: https://bugfish.eu/donate</string>
     <string name="notif_permission_needed">Benachrichtigungen erlauben, um über neue Artikel informiert zu werden</string>
 
     <!-- Notifications -->
@@ -112,9 +113,11 @@
     <!-- Privacy -->
     <string name="title_privacy">Datenschutz</string>
     <string name="privacy">Datenschutz</string>
+    <string name="privacy_policy">Datenschutz in RSS Reader Advanced (Stand: Version 1.0.2)\n\nKURZ GESAGT\nDiese App braucht kein Konto, zeigt keine Werbung und enthält kein Tracking und keine Analysedienste. Die App sendet keine Daten an uns.\n\nAUF DEINEM GERÄT GESPEICHERT\nDeine Feeds, Artikel, Favoriten, der Lesestatus und die Einstellungen werden auf deinem Gerät gespeichert. Wenn die Sicherung in deinen Android-Einstellungen aktiv ist, kann Android diese Daten in dein Google-Konto oder auf ein neues Gerät kopieren.\n\nINTERNETVERBINDUNGEN\n• Feeds: Wenn du einen Feed hinzufügst oder aktualisierst, verbindet sich die App direkt mit dem Server dieses Feeds. Der Server erhält deine IP-Adresse, die Uhrzeit und den Namen dieser App.\n• Online lesen: Wenn du „Online lesen“ gewählt hast, werden Artikel als Webseiten in der App geöffnet. Diese Webseiten können wie im Browser Cookies und Skripte verwenden. Android kann ihre Adressen mit Google Safe Browsing prüfen.\n• Bilder: Standardmäßig aus. Wenn du sie einschaltest, werden sie von anderen Servern geladen, die dann ebenfalls deine IP-Adresse erhalten.\n• Hintergrund-Updates: Standardmäßig aus. Wenn du sie einschaltest, ruft die App regelmäßig alle deine Feeds ab.\n• Links, auch der Spendenlink, öffnen sich in deinem Browser.\n\nFeeds und Webseiten werden von Dritten betrieben. Es gelten deren eigene Datenschutzerklärungen.\n\nTEILEN\nArtikel und Feeds verlassen die App nur, wenn du sie selbst teilst, per E-Mail sendest oder exportierst.\n\nDEINE DATEN LÖSCHEN\nWenn du einen Feed löschst, werden auch seine Artikel gelöscht. Favoriten bleiben, bis du sie entfernst. Wenn du die App deinstallierst oder ihre Daten löschst, wird alles von deinem Gerät entfernt. Sicherungen in deinem Google-Konto verwaltest du dort.\n\nKONTAKT\nBugfish, Kontaktinformationen: https://bugfish.eu</string>
 
     <!-- About -->
     <string name="about_app_tagline">Ein schlanker, fortschrittlicher RSS-Reader.</string>
+    <string name="about_ai_note">Diese App wurde vollständig mit KI programmiert. Sie kann versteckte Fehler oder Sicherheitslücken enthalten. Bitte sichere wichtige Daten regelmäßig.</string>
     <string name="about_version">Version %1$s</string>
     <string name="about_developer_header">Entwickler</string>
 
@@ -125,12 +128,6 @@
     <string name="offline_validate">Du bist offline — verbinde dich mit dem Internet, um einen Feed hinzuzufügen</string>
     <string name="blocked_link">Dieser Link wurde zu deiner Sicherheit blockiert</string>
     <string name="web_load_error">Seite konnte nicht geladen werden</string>
-
-    <!-- Pro upgrade -->
-    <string name="pro_dialog_title">Auf Pro upgraden</string>
-    <string name="pro_dialog_message">Die kostenlose Version ist auf %1$d Quellen begrenzt.\n\nHol dir \"RSS Reader Advanced Pro\" bei Google Play für unbegrenzte Quellen.</string>
-    <string name="pro_get">Pro holen</string>
-    <string name="pro_later">Jetzt nicht</string>
 
     <!-- content descriptions -->
     <string name="cd_favorite">Favorit</string>

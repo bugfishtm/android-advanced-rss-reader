@@ -22,5 +22,5 @@ dependencyResolutionManagement {
     }
 }
 
-rootProject.name = "RSS Reader Advanced (Free)"
+rootProject.name = "RSS Reader Advanced"
 include(":app")

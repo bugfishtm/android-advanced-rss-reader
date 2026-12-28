@@ -35,7 +35,6 @@
     <string name="opml_imported">%1$d nuovi feed importati</string>
     <string name="opml_import_none">Nessun nuovo feed trovato nel file</string>
     <string name="opml_import_failed">Impossibile leggere il file OPML</string>
-    <string name="opml_import_limited">%1$d feed importati. La versione gratuita è limitata a %2$d — passa a Pro per feed illimitati.</string>
 
     <string name="sort_by">Ordina:</string>
     <string name="filter_by">Fonte:</string>
@@ -91,6 +90,8 @@
     <string name="setting_push_sub">Mostra una notifica quando l\'aggiornamento in background trova nuovi articoli</string>
     <string name="setting_interval">Intervallo di aggiornamento</string>
     <string name="setting_about">Informazioni sull\'app</string>
+    <string name="setting_donate">Dona</string>
+    <string name="setting_donate_sub">Sostieni questa app o buone cause: https://bugfish.eu/donate</string>
     <string name="notif_permission_needed">Consenti le notifiche per ricevere avvisi sui nuovi articoli</string>
 
     <string name="channel_new_items">Nuovi articoli</string>
@@ -104,6 +105,7 @@
     <string name="privacy">Privacy</string>
 
     <string name="about_app_tagline">Un lettore RSS pulito e avanzato.</string>
+    <string name="about_ai_note">Questa app è stata programmata interamente con l\'IA. Può contenere bug o problemi di sicurezza nascosti: esegui il backup dei dati importanti.</string>
     <string name="about_version">Versione %1$s</string>
     <string name="about_developer_header">Sviluppatore</string>
 
@@ -114,10 +116,6 @@
     <string name="blocked_link">Questo link è stato bloccato per la tua sicurezza</string>
     <string name="web_load_error">Impossibile caricare la pagina</string>
 
-    <string name="pro_dialog_title">Passa a Pro</string>
-    <string name="pro_dialog_message">La versione gratuita è limitata a %1$d fonti.\n\nOttieni \"RSS Reader Advanced Pro\" su Google Play per fonti illimitate.</string>
-    <string name="pro_get">Ottieni Pro</string>
-    <string name="pro_later">Non ora</string>
 
     <string name="cd_favorite">Preferito</string>
     <string name="cd_add">Aggiungi fonte</string>

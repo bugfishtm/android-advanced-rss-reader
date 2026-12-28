@@ -38,7 +38,6 @@
     <string name="opml_imported">%1$d 件の新しいフィードをインポートしました</string>
     <string name="opml_import_none">このファイルに新しいフィードは見つかりませんでした</string>
     <string name="opml_import_failed">その OPML ファイルを読み込めませんでした</string>
-    <string name="opml_import_limited">%1$d 件のフィードをインポートしました。無料版は %2$d 件までです。Pro で無制限に。</string>
 
     <!-- All items -->
     <string name="sort_by">並び替え:</string>
@@ -99,6 +98,8 @@
     <string name="setting_push_sub">バックグラウンド更新で新着記事が見つかったときに通知を表示します</string>
     <string name="setting_interval">更新間隔</string>
     <string name="setting_about">このアプリについて</string>
+    <string name="setting_donate">寄付</string>
+    <string name="setting_donate_sub">このアプリや慈善活動を支援: https://bugfish.eu/donate</string>
     <string name="notif_permission_needed">新着記事の通知を受け取るには通知を許可してください</string>
 
     <!-- Notifications -->
@@ -114,6 +115,7 @@
 
     <!-- About -->
     <string name="about_app_tagline">シンプルで高機能な RSS リーダー。</string>
+    <string name="about_ai_note">このアプリはすべてAIによってコーディングされています。気づきにくい不具合やセキュリティ上の問題が含まれている可能性があるため、重要なデータはバックアップしてください。</string>
     <string name="about_version">バージョン %1$s</string>
     <string name="about_developer_header">開発者</string>
 
@@ -124,12 +126,6 @@
     <string name="offline_validate">オフラインです。フィードを追加するにはインターネットに接続してください</string>
     <string name="blocked_link">安全のためこのリンクはブロックされました</string>
     <string name="web_load_error">ページを読み込めませんでした</string>
-
-    <!-- Pro upgrade -->
-    <string name="pro_dialog_title">Pro にアップグレード</string>
-    <string name="pro_dialog_message">無料版はソース %1$d 件までです。\n\nGoogle Play で「RSS Reader Advanced Pro」を入手すると無制限になります。</string>
-    <string name="pro_get">Pro を入手</string>
-    <string name="pro_later">後で</string>
 
     <!-- content descriptions -->
     <string name="cd_favorite">お気に入り</string>

@@ -7,8 +7,8 @@ import android.view.View;
 import android.widget.ProgressBar;
 import android.widget.Toast;
 
+import androidx.activity.EdgeToEdge;
 import androidx.annotation.Nullable;
-import androidx.appcompat.app.AlertDialog;
 import androidx.appcompat.app.AppCompatActivity;
 import androidx.recyclerview.widget.DividerItemDecoration;
 import androidx.recyclerview.widget.LinearLayoutManager;
@@ -23,7 +23,6 @@ import java.util.HashSet;
 import java.util.List;
 import java.util.Set;
 
-import de.bugfish.rssreaderadvanced.AppConfig;
 import de.bugfish.rssreaderadvanced.R;
 import de.bugfish.rssreaderadvanced.data.RssRepository;
 import de.bugfish.rssreaderadvanced.data.Source;
@@ -33,7 +32,6 @@ import de.bugfish.rssreaderadvanced.net.RssFetcher;
 import de.bugfish.rssreaderadvanced.util.Bg;
 import de.bugfish.rssreaderadvanced.util.Net;
 import de.bugfish.rssreaderadvanced.util.PredefinedFeeds;
-import de.bugfish.rssreaderadvanced.util.Store;
 import de.bugfish.rssreaderadvanced.ui.adapters.PredefinedAdapter;
 
 /** Add a feed: validate + add a custom URL, or one-tap add from the catalogue. */
@@ -49,6 +47,7 @@ public class AddSourceActivity extends AppCompatActivity {
     @Override
     protected void onCreate(@Nullable Bundle savedInstanceState) {
         super.onCreate(savedInstanceState);
+        EdgeToEdge.enable(this);
         setContentView(R.layout.activity_add_source);
         repo = new RssRepository(this);
 
@@ -95,7 +94,6 @@ public class AddSourceActivity extends AppCompatActivity {
     }
 
     private void addCustom() {
-        if (!ensureCanAddSource()) return;
         String url = normalizeUrl(textOf(urlInput));
         final String name = textOf(nameInput);
         if (TextUtils.isEmpty(url)) {
@@ -128,16 +126,11 @@ public class AddSourceActivity extends AppCompatActivity {
     }
 
     private void addPredefined(PredefinedFeeds.Entry entry) {
-        if (!ensureCanAddSource()) return;
         if (repo.sourceUrlExists(entry.url)) {
             Toast.makeText(this, R.string.source_exists, Toast.LENGTH_SHORT).show();
             return;
         }
         long id = repo.addSource(entry.name, entry.url);
-        if (id == RssRepository.ADD_LIMIT_REACHED) {
-            showProDialog();
-            return;
-        }
         if (id < 0) {
             Toast.makeText(this, R.string.source_exists, Toast.LENGTH_SHORT).show();
             return;
@@ -147,34 +140,9 @@ public class AddSourceActivity extends AppCompatActivity {
         refreshCatalogue(); // hide the entry we just added
     }
 
-    /**
-     * Enforces the free-build source limit. In a Pro build (or under the limit)
-     * returns true; otherwise shows the upgrade prompt and returns false.
-     */
-    private boolean ensureCanAddSource() {
-        if (!AppConfig.FREE_VERSION) return true;
-        if (repo.getSourceCount() < AppConfig.FREE_MAX_SOURCES) return true;
-        showProDialog();
-        return false;
-    }
-
-    private void showProDialog() {
-        new AlertDialog.Builder(this)
-                .setTitle(R.string.pro_dialog_title)
-                .setMessage(getString(R.string.pro_dialog_message, AppConfig.FREE_MAX_SOURCES))
-                .setPositiveButton(R.string.pro_get, (d, w) ->
-                        Store.openPlayListing(this, AppConfig.PRO_PACKAGE))
-                .setNegativeButton(R.string.pro_later, null)
-                .show();
-    }
-
     /** Persists a validated custom source and stores the already-fetched items. */
     private void commitSource(String name, String url, FetchResult result) {
         long id = repo.addSource(name, url);
-        if (id == RssRepository.ADD_LIMIT_REACHED) {
-            showProDialog();
-            return;
-        }
         if (id < 0) {
             Toast.makeText(this, R.string.source_exists, Toast.LENGTH_SHORT).show();
             return;

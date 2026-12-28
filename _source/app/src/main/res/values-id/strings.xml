@@ -35,7 +35,6 @@
     <string name="opml_imported">%1$d feed baru diimpor</string>
     <string name="opml_import_none">Tidak ada feed baru ditemukan di file itu</string>
     <string name="opml_import_failed">Tidak dapat membaca file OPML itu</string>
-    <string name="opml_import_limited">%1$d feed diimpor. Versi gratis dibatasi hingga %2$d — dapatkan Pro untuk tanpa batas.</string>
 
     <string name="sort_by">Urutkan:</string>
     <string name="filter_by">Sumber:</string>
@@ -91,6 +90,8 @@
     <string name="setting_push_sub">Tampilkan notifikasi saat penyegaran latar belakang menemukan artikel baru</string>
     <string name="setting_interval">Interval penyegaran</string>
     <string name="setting_about">Tentang aplikasi ini</string>
+    <string name="setting_donate">Donasi</string>
+    <string name="setting_donate_sub">Dukung aplikasi ini atau kegiatan amal: https://bugfish.eu/donate</string>
     <string name="notif_permission_needed">Izinkan notifikasi untuk menerima peringatan artikel baru</string>
 
     <string name="channel_new_items">Artikel baru</string>
@@ -103,6 +104,7 @@
     <string name="privacy">Privasi</string>
 
     <string name="about_app_tagline">Pembaca RSS yang bersih dan canggih.</string>
+    <string name="about_ai_note">Aplikasi ini sepenuhnya diprogram oleh AI. Aplikasi ini mungkin mengandung bug atau masalah keamanan tersembunyi, jadi cadangkan data penting Anda.</string>
     <string name="about_version">Versi %1$s</string>
     <string name="about_developer_header">Pengembang</string>
 
@@ -113,10 +115,6 @@
     <string name="blocked_link">Tautan ini diblokir demi keamanan Anda</string>
     <string name="web_load_error">Tidak dapat memuat halaman</string>
 
-    <string name="pro_dialog_title">Tingkatkan ke Pro</string>
-    <string name="pro_dialog_message">Versi gratis dibatasi hingga %1$d sumber.\n\nDapatkan \"RSS Reader Advanced Pro\" di Google Play untuk sumber tanpa batas.</string>
-    <string name="pro_get">Dapatkan Pro</string>
-    <string name="pro_later">Nanti saja</string>
 
     <string name="cd_favorite">Favorit</string>
     <string name="cd_add">Tambah sumber</string>

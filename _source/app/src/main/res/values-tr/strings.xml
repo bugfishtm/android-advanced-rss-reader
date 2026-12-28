@@ -35,7 +35,6 @@
     <string name="opml_imported">%1$d yeni akış içe aktarıldı</string>
     <string name="opml_import_none">Bu dosyada yeni akış bulunamadı</string>
     <string name="opml_import_failed">Bu OPML dosyası okunamadı</string>
-    <string name="opml_import_limited">%1$d akış içe aktarıldı. Ücretsiz sürüm %2$d ile sınırlıdır — sınırsız için Pro\'ya geçin.</string>
 
     <string name="sort_by">Sırala:</string>
     <string name="filter_by">Kaynak:</string>
@@ -91,6 +90,8 @@
     <string name="setting_push_sub">Arka plan yenilemesi yeni makale bulduğunda bir bildirim göster</string>
     <string name="setting_interval">Yenileme aralığı</string>
     <string name="setting_about">Bu uygulama hakkında</string>
+    <string name="setting_donate">Bağış yap</string>
+    <string name="setting_donate_sub">Bu uygulamayı veya hayır işlerini destekleyin: https://bugfish.eu/donate</string>
     <string name="notif_permission_needed">Yeni makale uyarıları almak için bildirimlere izin verin</string>
 
     <string name="channel_new_items">Yeni makaleler</string>
@@ -104,6 +105,7 @@
     <string name="privacy">Gizlilik</string>
 
     <string name="about_app_tagline">Sade ve gelişmiş bir RSS okuyucu.</string>
+    <string name="about_ai_note">Bu uygulamanın kodu tamamen yapay zekâ tarafından yazılmıştır. Gizli hatalar veya güvenlik sorunları içerebilir; lütfen önemli verilerinizi yedekleyin.</string>
     <string name="about_version">Sürüm %1$s</string>
     <string name="about_developer_header">Geliştirici</string>
 
@@ -114,10 +116,6 @@
     <string name="blocked_link">Bu bağlantı güvenliğiniz için engellendi</string>
     <string name="web_load_error">Sayfa yüklenemedi</string>
 
-    <string name="pro_dialog_title">Pro\'ya yükselt</string>
-    <string name="pro_dialog_message">Ücretsiz sürüm %1$d kaynakla sınırlıdır.\n\nSınırsız kaynak için Google Play\'den \"RSS Reader Advanced Pro\" edinin.</string>
-    <string name="pro_get">Pro edin</string>
-    <string name="pro_later">Şimdi değil</string>
 
     <string name="cd_favorite">Favori</string>
     <string name="cd_add">Kaynak ekle</string>

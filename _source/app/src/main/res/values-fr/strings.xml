@@ -38,7 +38,6 @@
     <string name="opml_imported">%1$d nouveau(x) flux importé(s)</string>
     <string name="opml_import_none">Aucun nouveau flux trouvé dans ce fichier</string>
     <string name="opml_import_failed">Impossible de lire ce fichier OPML</string>
-    <string name="opml_import_limited">%1$d flux importé(s). La version gratuite est limitée à %2$d — passez à Pro pour un nombre illimité.</string>
 
     <!-- All items -->
     <string name="sort_by">Trier :</string>
@@ -99,6 +98,8 @@
     <string name="setting_push_sub">Afficher une notification lorsque l\'actualisation en arrière-plan trouve de nouveaux articles</string>
     <string name="setting_interval">Intervalle d\'actualisation</string>
     <string name="setting_about">À propos de l\'application</string>
+    <string name="setting_donate">Faire un don</string>
+    <string name="setting_donate_sub">Soutenez cette application ou de bonnes causes : https://bugfish.eu/donate</string>
     <string name="notif_permission_needed">Autorisez les notifications pour être averti des nouveaux articles</string>
 
     <!-- Notifications -->
@@ -115,6 +116,7 @@
 
     <!-- About -->
     <string name="about_app_tagline">Un lecteur RSS épuré et avancé.</string>
+    <string name="about_ai_note">Cette application a été entièrement programmée par IA. Elle peut contenir des bugs ou des failles de sécurité cachés ; pensez à sauvegarder vos données importantes.</string>
     <string name="about_version">Version %1$s</string>
     <string name="about_developer_header">Développeur</string>
 
@@ -125,12 +127,6 @@
     <string name="offline_validate">Vous êtes hors ligne — connectez-vous à Internet pour ajouter un flux</string>
     <string name="blocked_link">Ce lien a été bloqué pour votre sécurité</string>
     <string name="web_load_error">Impossible de charger la page</string>
-
-    <!-- Pro upgrade -->
-    <string name="pro_dialog_title">Passer à Pro</string>
-    <string name="pro_dialog_message">La version gratuite est limitée à %1$d sources.\n\nObtenez « RSS Reader Advanced Pro » sur Google Play pour des sources illimitées.</string>
-    <string name="pro_get">Obtenir Pro</string>
-    <string name="pro_later">Plus tard</string>
 
     <!-- content descriptions -->
     <string name="cd_favorite">Favori</string>

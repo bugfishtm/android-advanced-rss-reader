@@ -35,7 +35,6 @@
     <string name="opml_imported">%1$d fluxuri noi importate</string>
     <string name="opml_import_none">Niciun flux nou găsit în acel fișier</string>
     <string name="opml_import_failed">Nu s-a putut citi acel fișier OPML</string>
-    <string name="opml_import_limited">%1$d fluxuri importate. Versiunea gratuită este limitată la %2$d — treci la Pro pentru fluxuri nelimitate.</string>
 
     <string name="sort_by">Sortează:</string>
     <string name="filter_by">Sursă:</string>
@@ -91,6 +90,8 @@
     <string name="setting_push_sub">Afișează o notificare când reîmprospătarea în fundal găsește articole noi</string>
     <string name="setting_interval">Interval de reîmprospătare</string>
     <string name="setting_about">Despre această aplicație</string>
+    <string name="setting_donate">Donează</string>
+    <string name="setting_donate_sub">Susține această aplicație sau cauze bune: https://bugfish.eu/donate</string>
     <string name="notif_permission_needed">Permite notificările pentru a primi alerte despre articole noi</string>
 
     <string name="channel_new_items">Articole noi</string>
@@ -105,6 +106,7 @@
     <string name="privacy">Confidențialitate</string>
 
     <string name="about_app_tagline">Un cititor RSS curat și avansat.</string>
+    <string name="about_ai_note">Această aplicație a fost programată în întregime de AI. Poate conține erori sau probleme de securitate ascunse, așa că fă copii de rezervă ale datelor importante.</string>
     <string name="about_version">Versiunea %1$s</string>
     <string name="about_developer_header">Dezvoltator</string>
 
@@ -115,10 +117,6 @@
     <string name="blocked_link">Acest link a fost blocat pentru siguranța ta</string>
     <string name="web_load_error">Pagina nu a putut fi încărcată</string>
 
-    <string name="pro_dialog_title">Treci la Pro</string>
-    <string name="pro_dialog_message">Versiunea gratuită este limitată la %1$d surse.\n\nObține „RSS Reader Advanced Pro” din Google Play pentru surse nelimitate.</string>
-    <string name="pro_get">Obține Pro</string>
-    <string name="pro_later">Nu acum</string>
 
     <string name="cd_favorite">Favorit</string>
     <string name="cd_add">Adaugă sursă</string>

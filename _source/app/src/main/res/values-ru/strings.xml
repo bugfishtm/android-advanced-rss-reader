@@ -38,7 +38,6 @@
     <string name="opml_imported">Импортировано новых лент: %1$d</string>
     <string name="opml_import_none">В этом файле не найдено новых лент</string>
     <string name="opml_import_failed">Не удалось прочитать этот файл OPML</string>
-    <string name="opml_import_limited">Импортировано лент: %1$d. Бесплатная версия ограничена %2$d — оформите Pro для неограниченного числа.</string>
 
     <!-- All items -->
     <string name="sort_by">Сортировка:</string>
@@ -99,6 +98,8 @@
     <string name="setting_push_sub">Показывать уведомление, когда фоновое обновление находит новые статьи</string>
     <string name="setting_interval">Интервал обновления</string>
     <string name="setting_about">Об этом приложении</string>
+    <string name="setting_donate">Пожертвовать</string>
+    <string name="setting_donate_sub">Поддержите это приложение или благотворительность: https://bugfish.eu/donate</string>
     <string name="notif_permission_needed">Разрешите уведомления, чтобы получать оповещения о новых статьях</string>
 
     <!-- Notifications -->
@@ -117,6 +118,7 @@
 
     <!-- About -->
     <string name="about_app_tagline">Простое и продвинутое приложение для чтения RSS.</string>
+    <string name="about_ai_note">Это приложение полностью написано ИИ. В нём могут быть скрытые ошибки или проблемы безопасности, поэтому делайте резервные копии важных данных.</string>
     <string name="about_version">Версия %1$s</string>
     <string name="about_developer_header">Разработчик</string>
 
@@ -127,12 +129,6 @@
     <string name="offline_validate">Вы офлайн — подключитесь к интернету, чтобы добавить ленту</string>
     <string name="blocked_link">Эта ссылка заблокирована для вашей безопасности</string>
     <string name="web_load_error">Не удалось загрузить страницу</string>
-
-    <!-- Pro upgrade -->
-    <string name="pro_dialog_title">Перейти на Pro</string>
-    <string name="pro_dialog_message">Бесплатная версия ограничена %1$d источниками.\n\nУстановите «RSS Reader Advanced Pro» в Google Play для неограниченного числа источников.</string>
-    <string name="pro_get">Получить Pro</string>
-    <string name="pro_later">Не сейчас</string>
 
     <!-- content descriptions -->
     <string name="cd_favorite">В избранное</string>

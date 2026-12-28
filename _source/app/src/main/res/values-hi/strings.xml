@@ -35,7 +35,6 @@
     <string name="opml_imported">%1$d नए फ़ीड आयात किए गए</string>
     <string name="opml_import_none">उस फ़ाइल में कोई नया फ़ीड नहीं मिला</string>
     <string name="opml_import_failed">वह OPML फ़ाइल पढ़ी नहीं जा सकी</string>
-    <string name="opml_import_limited">%1$d फ़ीड आयात किए गए. मुफ़्त संस्करण %2$d तक सीमित है — असीमित के लिए Pro लें.</string>
 
     <string name="sort_by">क्रमबद्ध करें:</string>
     <string name="filter_by">स्रोत:</string>
@@ -91,6 +90,8 @@
     <string name="setting_push_sub">जब बैकग्राउंड रीफ़्रेश को नए लेख मिलें तो सूचना दिखाएँ</string>
     <string name="setting_interval">रीफ़्रेश अंतराल</string>
     <string name="setting_about">इस ऐप के बारे में</string>
+    <string name="setting_donate">दान करें</string>
+    <string name="setting_donate_sub">इस ऐप या नेक कामों का समर्थन करें: https://bugfish.eu/donate</string>
     <string name="notif_permission_needed">नए लेखों की सूचनाएँ पाने के लिए सूचनाओं की अनुमति दें</string>
 
     <string name="channel_new_items">नए लेख</string>
@@ -104,6 +105,7 @@
     <string name="privacy">गोपनीयता</string>
 
     <string name="about_app_tagline">एक साफ़-सुथरा, उन्नत RSS रीडर.</string>
+    <string name="about_ai_note">यह ऐप पूरी तरह AI द्वारा कोड किया गया है। इसमें छिपे हुए बग या सुरक्षा समस्याएँ हो सकती हैं, इसलिए महत्वपूर्ण डेटा का बैकअप रखें।</string>
     <string name="about_version">संस्करण %1$s</string>
     <string name="about_developer_header">डेवलपर</string>
 
@@ -114,10 +116,6 @@
     <string name="blocked_link">आपकी सुरक्षा के लिए यह लिंक ब्लॉक किया गया</string>
     <string name="web_load_error">पेज लोड नहीं हो सका</string>
 
-    <string name="pro_dialog_title">Pro में अपग्रेड करें</string>
-    <string name="pro_dialog_message">मुफ़्त संस्करण %1$d स्रोतों तक सीमित है.\n\nअसीमित स्रोतों के लिए Google Play पर \"RSS Reader Advanced Pro\" प्राप्त करें.</string>
-    <string name="pro_get">Pro प्राप्त करें</string>
-    <string name="pro_later">अभी नहीं</string>
 
     <string name="cd_favorite">पसंदीदा</string>
     <string name="cd_add">स्रोत जोड़ें</string>

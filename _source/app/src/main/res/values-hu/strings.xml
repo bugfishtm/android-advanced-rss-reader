@@ -35,7 +35,6 @@
     <string name="opml_imported">%1$d új hírcsatorna importálva</string>
     <string name="opml_import_none">Nem található új hírcsatorna a fájlban</string>
     <string name="opml_import_failed">Nem sikerült beolvasni az OPML-fájlt</string>
-    <string name="opml_import_limited">%1$d hírcsatorna importálva. Az ingyenes verzió %2$d forrásra korlátozott — szerezd be a Prót a korlátlan használatért.</string>
 
     <string name="sort_by">Rendezés:</string>
     <string name="filter_by">Forrás:</string>
@@ -91,6 +90,8 @@
     <string name="setting_push_sub">Értesítés megjelenítése, ha a háttérfrissítés új cikkeket talál</string>
     <string name="setting_interval">Frissítési gyakoriság</string>
     <string name="setting_about">Az alkalmazásról</string>
+    <string name="setting_donate">Adományozás</string>
+    <string name="setting_donate_sub">Támogasd ezt az alkalmazást vagy jó ügyeket: https://bugfish.eu/donate</string>
     <string name="notif_permission_needed">Engedélyezd az értesítéseket az új cikkekről szóló riasztásokhoz</string>
 
     <string name="channel_new_items">Új cikkek</string>
@@ -104,6 +105,7 @@
     <string name="privacy">Adatvédelem</string>
 
     <string name="about_app_tagline">Letisztult, fejlett RSS-olvasó.</string>
+    <string name="about_ai_note">Ezt az alkalmazást teljes egészében MI programozta. Rejtett hibákat vagy biztonsági problémákat tartalmazhat, ezért készíts biztonsági mentést a fontos adatokról.</string>
     <string name="about_version">Verzió: %1$s</string>
     <string name="about_developer_header">Fejlesztő</string>
 
@@ -114,10 +116,6 @@
     <string name="blocked_link">Ezt a hivatkozást a biztonságod érdekében letiltottuk</string>
     <string name="web_load_error">Nem sikerült betölteni az oldalt</string>
 
-    <string name="pro_dialog_title">Váltás Próra</string>
-    <string name="pro_dialog_message">Az ingyenes verzió %1$d forrásra korlátozott.\n\nSzerezd be az „RSS Reader Advanced Pro” alkalmazást a Google Playen a korlátlan forrásokért.</string>
-    <string name="pro_get">Pro beszerzése</string>
-    <string name="pro_later">Most nem</string>
 
     <string name="cd_favorite">Kedvenc</string>
     <string name="cd_add">Forrás hozzáadása</string>

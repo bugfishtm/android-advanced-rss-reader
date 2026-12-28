@@ -35,7 +35,6 @@
     <string name="opml_imported">%1$d nieuwe feed(s) geïmporteerd</string>
     <string name="opml_import_none">Geen nieuwe feeds gevonden in dat bestand</string>
     <string name="opml_import_failed">Kan dat OPML-bestand niet lezen</string>
-    <string name="opml_import_limited">%1$d feed(s) geïmporteerd. De gratis versie is beperkt tot %2$d — neem Pro voor onbeperkt.</string>
 
     <string name="sort_by">Sorteren:</string>
     <string name="filter_by">Bron:</string>
@@ -91,6 +90,8 @@
     <string name="setting_push_sub">Toon een melding wanneer de achtergrondvernieuwing nieuwe artikelen vindt</string>
     <string name="setting_interval">Vernieuwingsinterval</string>
     <string name="setting_about">Over deze app</string>
+    <string name="setting_donate">Doneren</string>
+    <string name="setting_donate_sub">Steun deze app of goede doelen: https://bugfish.eu/donate</string>
     <string name="notif_permission_needed">Sta meldingen toe om waarschuwingen over nieuwe artikelen te ontvangen</string>
 
     <string name="channel_new_items">Nieuwe artikelen</string>
@@ -104,6 +105,7 @@
     <string name="privacy">Privacy</string>
 
     <string name="about_app_tagline">Een strakke, geavanceerde RSS-lezer.</string>
+    <string name="about_ai_note">Deze app is volledig met AI geprogrammeerd. De app kan verborgen fouten of beveiligingsproblemen bevatten, dus maak back-ups van belangrijke gegevens.</string>
     <string name="about_version">Versie %1$s</string>
     <string name="about_developer_header">Ontwikkelaar</string>
 
@@ -114,10 +116,6 @@
     <string name="blocked_link">Deze link is voor je veiligheid geblokkeerd</string>
     <string name="web_load_error">Kan de pagina niet laden</string>
 
-    <string name="pro_dialog_title">Upgraden naar Pro</string>
-    <string name="pro_dialog_message">De gratis versie is beperkt tot %1$d bronnen.\n\nHaal \"RSS Reader Advanced Pro\" in Google Play voor onbeperkte bronnen.</string>
-    <string name="pro_get">Pro halen</string>
-    <string name="pro_later">Niet nu</string>
 
     <string name="cd_favorite">Favoriet</string>
     <string name="cd_add">Bron toevoegen</string>

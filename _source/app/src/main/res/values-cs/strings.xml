@@ -35,7 +35,6 @@
     <string name="opml_imported">Importováno nových kanálů: %1$d</string>
     <string name="opml_import_none">V tomto souboru nebyly nalezeny žádné nové kanály</string>
     <string name="opml_import_failed">Tento soubor OPML nelze přečíst</string>
-    <string name="opml_import_limited">Importováno kanálů: %1$d. Bezplatná verze je omezena na %2$d — pořiďte si Pro pro neomezený počet.</string>
 
     <string name="sort_by">Řadit:</string>
     <string name="filter_by">Zdroj:</string>
@@ -91,6 +90,8 @@
     <string name="setting_push_sub">Zobrazit oznámení, když obnovení na pozadí najde nové články</string>
     <string name="setting_interval">Interval obnovování</string>
     <string name="setting_about">O této aplikaci</string>
+    <string name="setting_donate">Přispět</string>
+    <string name="setting_donate_sub">Podpořte tuto aplikaci nebo dobrou věc: https://bugfish.eu/donate</string>
     <string name="notif_permission_needed">Povolte oznámení pro upozornění na nové články</string>
 
     <string name="channel_new_items">Nové články</string>
@@ -106,6 +107,7 @@
     <string name="privacy">Soukromí</string>
 
     <string name="about_app_tagline">Přehledná a pokročilá čtečka RSS.</string>
+    <string name="about_ai_note">Tato aplikace byla kompletně naprogramována pomocí AI. Může obsahovat skryté chyby nebo bezpečnostní problémy, proto si důležitá data zálohujte.</string>
     <string name="about_version">Verze %1$s</string>
     <string name="about_developer_header">Vývojář</string>
 
@@ -116,10 +118,6 @@
     <string name="blocked_link">Tento odkaz byl zablokován pro vaši bezpečnost</string>
     <string name="web_load_error">Stránku se nepodařilo načíst</string>
 
-    <string name="pro_dialog_title">Přejít na Pro</string>
-    <string name="pro_dialog_message">Bezplatná verze je omezena na %1$d zdrojů.\n\nZískejte „RSS Reader Advanced Pro“ na Google Play pro neomezené zdroje.</string>
-    <string name="pro_get">Získat Pro</string>
-    <string name="pro_later">Teď ne</string>
 
     <string name="cd_favorite">Oblíbené</string>
     <string name="cd_add">Přidat zdroj</string>

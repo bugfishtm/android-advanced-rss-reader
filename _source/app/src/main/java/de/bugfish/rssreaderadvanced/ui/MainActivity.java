@@ -27,7 +27,6 @@ import java.io.OutputStream;
 import java.nio.charset.StandardCharsets;
 import java.util.List;
 
-import de.bugfish.rssreaderadvanced.AppConfig;
 import de.bugfish.rssreaderadvanced.R;
 import de.bugfish.rssreaderadvanced.data.RssRepository;
 import de.bugfish.rssreaderadvanced.data.Source;
@@ -255,34 +254,22 @@ public class MainActivity extends AppCompatActivity {
                 if (is == null) return null;
                 List<Opml.Entry> entries = Opml.parse(is);
                 int added = 0;
-                int limitSkipped = 0;
                 for (Opml.Entry e : entries) {
-                    if (AppConfig.FREE_VERSION
-                            && repo.getSourceCount() >= AppConfig.FREE_MAX_SOURCES) {
-                        limitSkipped++;
-                        continue;
-                    }
                     if (repo.sourceUrlExists(e.url)) continue;
                     if (repo.addSource(e.name, e.url) >= 0) added++;
                 }
-                return new int[]{added, limitSkipped};
+                return added;
             } catch (Exception e) {
                 return null;
             }
-        }, res -> {
+        }, added -> {
             if (isFinishing() || isDestroyed()) return;
-            if (res == null) {
+            if (added == null) {
                 Toast.makeText(this, R.string.opml_import_failed, Toast.LENGTH_LONG).show();
                 return;
             }
-            int added = res[0];
-            int limitSkipped = res[1];
-            if (added == 0 && limitSkipped == 0) {
+            if (added == 0) {
                 Toast.makeText(this, R.string.opml_import_none, Toast.LENGTH_LONG).show();
-            } else if (limitSkipped > 0) {
-                Toast.makeText(this,
-                        getString(R.string.opml_import_limited, added, AppConfig.FREE_MAX_SOURCES),
-                        Toast.LENGTH_LONG).show();
             } else {
                 Toast.makeText(this, getString(R.string.opml_imported, added), Toast.LENGTH_LONG).show();
             }

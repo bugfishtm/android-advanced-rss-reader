@@ -777,11 +777,15 @@
   
 
 
-<div><h1 id="rss-reader-advanced">RSS Reader Advanced</h1>
+<div><div class="admonition warning">
+<p class="admonition-title">This software is fully AI-coded</p>
+<p>AI makes new features and fixes possible faster, but the code may contain hidden bugs or security problems. Please test it before you rely on it and keep backups of important data.</p>
+</div>
+<h1 id="rss-reader-advanced">RSS Reader Advanced</h1>
 <p>A clean, modern Android RSS/Atom feed reader with favorites, search, and background refresh.</p>
 <hr>
 <h2 id="introduction">Introduction</h2>
-<p>RSS Reader Advanced is a ready-to-use Android Studio project designed to deliver a fast, clean RSS/Atom feed reader. The app lets you subscribe to any number of feeds as sources, browse every article in one combined list, star items as favorites, and search across your articles. It also includes handy extras such as OPML import/export, mark-all-as-read, predefined feeds to get started quickly, background refresh with notifications, dark mode, and localization into many languages. From a single codebase it builds two product flavours — a free (Lite) build and an unlimited Pro build — which you can compile into finished <code>.apk</code> files. All you need is Android Studio installed on your system, and you can quickly make the necessary changes.</p>
+<p>RSS Reader Advanced is a ready-to-use Android Studio project designed to deliver a fast, clean RSS/Atom feed reader. The app lets you subscribe to any number of feeds as sources, browse every article in one combined list, star items as favorites, and search across your articles. It also includes handy extras such as OPML import/export, mark-all-as-read, predefined feeds to get started quickly, background refresh with notifications, dark mode, and localization into many languages. There is a single version, and every feature is included. All you need is Android Studio installed on your system, and you can quickly make the necessary changes.</p>
 <h3 id="installation-and-updates">Installation and Updates</h3>
 <p>You don't need to compile the project to use the app. RSS Reader Advanced is available in the <a href="https://store.suitefish.com">Suitefish Store</a>, a free software store without ads or tracking. Install it with the Suitefish app for Android, which also finds and installs updates, or download the APK from the store website. The <a href="./download.html">Downloads Section</a> explains both ways step by step.</p>
 <h3 id="requirements">Requirements</h3>
@@ -790,9 +794,9 @@
 </ul>
 <h3 id="modifications">Modifications</h3>
 <ul>
-<li>Open the <code>AppConfig.java</code> file located at <code>app/src/main/java/de/bugfish/rssreaderadvanced/</code>.</li>
+<li>Open the <code>strings.xml</code> file located at <code>app/src/main/res/values/</code>.</li>
 <li>
-<p>Adjust the build switches, such as the free/pro source limit, to fit your needs.</p>
+<p>Adjust the app name, texts and developer information to fit your needs.</p>
 </li>
 <li>
 <p>Replace the default app image by updating the image files located in <code>app/src/main/res/</code>.</p>

@@ -35,7 +35,6 @@
     <string name="opml_imported">นำเข้า %1$d ฟีดใหม่แล้ว</string>
     <string name="opml_import_none">ไม่พบฟีดใหม่ในไฟล์นั้น</string>
     <string name="opml_import_failed">ไม่สามารถอ่านไฟล์ OPML นั้นได้</string>
-    <string name="opml_import_limited">นำเข้า %1$d ฟีดแล้ว รุ่นฟรีจำกัดที่ %2$d — รับ Pro เพื่อไม่จำกัด</string>
 
     <string name="sort_by">จัดเรียง:</string>
     <string name="filter_by">แหล่งข่าว:</string>
@@ -91,6 +90,8 @@
     <string name="setting_push_sub">แสดงการแจ้งเตือนเมื่อการรีเฟรชเบื้องหลังพบบทความใหม่</string>
     <string name="setting_interval">ช่วงเวลารีเฟรช</string>
     <string name="setting_about">เกี่ยวกับแอปนี้</string>
+    <string name="setting_donate">บริจาค</string>
+    <string name="setting_donate_sub">สนับสนุนแอปนี้หรือการกุศล: https://bugfish.eu/donate</string>
     <string name="notif_permission_needed">อนุญาตการแจ้งเตือนเพื่อรับการแจ้งเตือนบทความใหม่</string>
 
     <string name="channel_new_items">บทความใหม่</string>
@@ -103,6 +104,7 @@
     <string name="privacy">ความเป็นส่วนตัว</string>
 
     <string name="about_app_tagline">โปรแกรมอ่าน RSS ที่สะอาดตาและทรงพลัง</string>
+    <string name="about_ai_note">แอปนี้เขียนโค้ดด้วย AI ทั้งหมด อาจมีข้อบกพร่องหรือปัญหาด้านความปลอดภัยที่ซ่อนอยู่ โปรดสำรองข้อมูลสำคัญของคุณ</string>
     <string name="about_version">เวอร์ชัน %1$s</string>
     <string name="about_developer_header">ผู้พัฒนา</string>
 
@@ -113,10 +115,6 @@
     <string name="blocked_link">ลิงก์นี้ถูกบล็อกเพื่อความปลอดภัยของคุณ</string>
     <string name="web_load_error">ไม่สามารถโหลดหน้าเว็บได้</string>
 
-    <string name="pro_dialog_title">อัปเกรดเป็น Pro</string>
-    <string name="pro_dialog_message">รุ่นฟรีจำกัดที่ %1$d แหล่งข่าว\n\nรับ \"RSS Reader Advanced Pro\" บน Google Play เพื่อแหล่งข่าวไม่จำกัด</string>
-    <string name="pro_get">รับ Pro</string>
-    <string name="pro_later">ไว้ก่อน</string>
 
     <string name="cd_favorite">รายการโปรด</string>
     <string name="cd_add">เพิ่มแหล่งข่าว</string>

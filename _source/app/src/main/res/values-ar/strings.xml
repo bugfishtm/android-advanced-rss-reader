@@ -35,7 +35,6 @@
     <string name="opml_imported">تم استيراد %1$d خلاصة جديدة</string>
     <string name="opml_import_none">لم يتم العثور على خلاصات جديدة في ذلك الملف</string>
     <string name="opml_import_failed">تعذّر قراءة ملف OPML هذا</string>
-    <string name="opml_import_limited">تم استيراد %1$d خلاصة. النسخة المجانية محدودة بـ %2$d — احصل على Pro لعدد غير محدود.</string>
 
     <string name="sort_by">الترتيب:</string>
     <string name="filter_by">المصدر:</string>
@@ -91,6 +90,8 @@
     <string name="setting_push_sub">عرض إشعار عندما يعثر تحديث الخلفية على مقالات جديدة</string>
     <string name="setting_interval">فترة التحديث</string>
     <string name="setting_about">حول هذا التطبيق</string>
+    <string name="setting_donate">تبرّع</string>
+    <string name="setting_donate_sub">ادعم هذا التطبيق أو الأعمال الخيرية: https://bugfish.eu/donate</string>
     <string name="notif_permission_needed">اسمح بالإشعارات لتلقّي تنبيهات المقالات الجديدة</string>
 
     <string name="channel_new_items">مقالات جديدة</string>
@@ -108,6 +109,7 @@
     <string name="privacy">الخصوصية</string>
 
     <string name="about_app_tagline">قارئ RSS أنيق ومتقدم.</string>
+    <string name="about_ai_note">تمت برمجة هذا التطبيق بالكامل بواسطة الذكاء الاصطناعي. قد يحتوي على أخطاء أو مشكلات أمنية خفية، لذا يُرجى الاحتفاظ بنسخ احتياطية من بياناتك المهمة.</string>
     <string name="about_version">الإصدار %1$s</string>
     <string name="about_developer_header">المطوّر</string>
 
@@ -118,10 +120,6 @@
     <string name="blocked_link">تم حظر هذا الرابط من أجل سلامتك</string>
     <string name="web_load_error">تعذّر تحميل الصفحة</string>
 
-    <string name="pro_dialog_title">الترقية إلى Pro</string>
-    <string name="pro_dialog_message">النسخة المجانية محدودة بـ %1$d مصادر.\n\nاحصل على «RSS Reader Advanced Pro» على Google Play لمصادر غير محدودة.</string>
-    <string name="pro_get">الحصول على Pro</string>
-    <string name="pro_later">ليس الآن</string>
 
     <string name="cd_favorite">المفضلة</string>
     <string name="cd_add">إضافة مصدر</string>

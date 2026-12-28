@@ -35,7 +35,6 @@
     <string name="opml_imported">Імпортовано нових стрічок: %1$d</string>
     <string name="opml_import_none">У цьому файлі не знайдено нових стрічок</string>
     <string name="opml_import_failed">Не вдалося прочитати цей файл OPML</string>
-    <string name="opml_import_limited">Імпортовано стрічок: %1$d. Безкоштовна версія обмежена %2$d — придбайте Pro для необмеженої кількості.</string>
 
     <string name="sort_by">Сортування:</string>
     <string name="filter_by">Джерело:</string>
@@ -91,6 +90,8 @@
     <string name="setting_push_sub">Показувати сповіщення, коли фонове оновлення знаходить нові статті</string>
     <string name="setting_interval">Інтервал оновлення</string>
     <string name="setting_about">Про цей застосунок</string>
+    <string name="setting_donate">Пожертвувати</string>
+    <string name="setting_donate_sub">Підтримайте цей застосунок або добрі справи: https://bugfish.eu/donate</string>
     <string name="notif_permission_needed">Дозвольте сповіщення, щоб отримувати оповіщення про нові статті</string>
 
     <string name="channel_new_items">Нові статті</string>
@@ -106,6 +107,7 @@
     <string name="privacy">Конфіденційність</string>
 
     <string name="about_app_tagline">Простий та потужний застосунок для читання RSS.</string>
+    <string name="about_ai_note">Цей застосунок повністю написаний ШІ. Він може містити приховані помилки або проблеми безпеки, тому робіть резервні копії важливих даних.</string>
     <string name="about_version">Версія %1$s</string>
     <string name="about_developer_header">Розробник</string>
 
@@ -116,10 +118,6 @@
     <string name="blocked_link">Це посилання заблоковано задля вашої безпеки</string>
     <string name="web_load_error">Не вдалося завантажити сторінку</string>
 
-    <string name="pro_dialog_title">Перейти на Pro</string>
-    <string name="pro_dialog_message">Безкоштовна версія обмежена %1$d джерелами.\n\nВстановіть «RSS Reader Advanced Pro» у Google Play для необмеженої кількості джерел.</string>
-    <string name="pro_get">Отримати Pro</string>
-    <string name="pro_later">Не зараз</string>
 
     <string name="cd_favorite">В обране</string>
     <string name="cd_add">Додати джерело</string>

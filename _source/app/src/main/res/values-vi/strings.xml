@@ -35,7 +35,6 @@
     <string name="opml_imported">Đã nhập %1$d nguồn cấp mới</string>
     <string name="opml_import_none">Không tìm thấy nguồn cấp mới nào trong tệp đó</string>
     <string name="opml_import_failed">Không thể đọc tệp OPML đó</string>
-    <string name="opml_import_limited">Đã nhập %1$d nguồn cấp. Phiên bản miễn phí giới hạn %2$d — mua Pro để không giới hạn.</string>
 
     <string name="sort_by">Sắp xếp:</string>
     <string name="filter_by">Nguồn:</string>
@@ -91,6 +90,8 @@
     <string name="setting_push_sub">Hiển thị thông báo khi việc làm mới trong nền tìm thấy bài viết mới</string>
     <string name="setting_interval">Khoảng thời gian làm mới</string>
     <string name="setting_about">Về ứng dụng này</string>
+    <string name="setting_donate">Quyên góp</string>
+    <string name="setting_donate_sub">Ủng hộ ứng dụng này hoặc các hoạt động thiện nguyện: https://bugfish.eu/donate</string>
     <string name="notif_permission_needed">Cho phép thông báo để nhận cảnh báo về bài viết mới</string>
 
     <string name="channel_new_items">Bài viết mới</string>
@@ -103,6 +104,7 @@
     <string name="privacy">Quyền riêng tư</string>
 
     <string name="about_app_tagline">Trình đọc RSS gọn gàng và nâng cao.</string>
+    <string name="about_ai_note">Ứng dụng này được lập trình hoàn toàn bằng AI. Ứng dụng có thể chứa lỗi hoặc vấn đề bảo mật tiềm ẩn, vì vậy hãy sao lưu dữ liệu quan trọng.</string>
     <string name="about_version">Phiên bản %1$s</string>
     <string name="about_developer_header">Nhà phát triển</string>
 
@@ -113,10 +115,6 @@
     <string name="blocked_link">Liên kết này đã bị chặn vì sự an toàn của bạn</string>
     <string name="web_load_error">Không thể tải trang</string>
 
-    <string name="pro_dialog_title">Nâng cấp lên Pro</string>
-    <string name="pro_dialog_message">Phiên bản miễn phí giới hạn %1$d nguồn.\n\nTải \"RSS Reader Advanced Pro\" trên Google Play để có nguồn không giới hạn.</string>
-    <string name="pro_get">Lấy Pro</string>
-    <string name="pro_later">Để sau</string>
 
     <string name="cd_favorite">Yêu thích</string>
     <string name="cd_add">Thêm nguồn</string>

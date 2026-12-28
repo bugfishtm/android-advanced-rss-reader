@@ -1,5 +1,5 @@
 <resources>
-    <string name="app_name">RSS Reader Advanced (Lite)</string>
+    <string name="app_name">RSS Reader Advanced Pro</string>
 
     <!-- Bottom navigation -->
     <string name="nav_all">All Items</string>
@@ -40,7 +40,6 @@
     <string name="opml_imported">Imported %1$d new feed(s)</string>
     <string name="opml_import_none">No new feeds found in that file</string>
     <string name="opml_import_failed">Couldn\'t read that OPML file</string>
-    <string name="opml_import_limited">Imported %1$d feed(s). The free version is limited to %2$d — get Pro for unlimited.</string>
 
     <!-- All items -->
     <string name="sort_by">Sort:</string>
@@ -101,6 +100,8 @@
     <string name="setting_push_sub">Show a notification when background refresh finds new articles</string>
     <string name="setting_interval">Refresh interval</string>
     <string name="setting_about">About this app</string>
+    <string name="setting_donate">Donate</string>
+    <string name="setting_donate_sub">Support this app or good causes: https://bugfish.eu/donate</string>
     <string name="notif_permission_needed">Allow notifications to receive new-item alerts</string>
 
     <!-- Notifications -->
@@ -114,16 +115,18 @@
     <!-- Privacy (developer edits privacy_policy) -->
     <string name="title_privacy">Privacy</string>
     <string name="privacy">Privacy</string>
-    <string name="privacy_policy">Replace this text in res/values/strings.xml (privacy_policy) with your own privacy policy.\n\nDescribe what data the app stores (it is all on-device: your feed list, items and favorites), that no account is required, and that enabling image loading or reading articles online connects to third-party servers which may see your IP address.</string>
+    <string name="privacy_policy">Privacy in RSS Reader Advanced (as of version 1.0.2)\n\nIN SHORT\nThis app needs no account, shows no ads and contains no tracking or analytics. The app sends no data to us.\n\nSTORED ON YOUR DEVICE\nYour feeds, articles, favorites, read status and settings are stored on your device. If backup is turned on in your Android settings, Android can copy this data to your Google account or to a new device.\n\nINTERNET CONNECTIONS\n• Feeds: When you add or refresh a feed, the app connects directly to that feed\'s server. The server receives your IP address, the time and the name of this app.\n• Reading online: If you chose \"Read online\", articles open as websites inside the app. These websites can use cookies and scripts, like in a browser. Android may check their addresses with Google Safe Browsing.\n• Images: Off by default. If you turn them on, they are loaded from other servers, which then also receive your IP address.\n• Background updates: Off by default. If you turn them on, the app regularly contacts all your feeds.\n• Links, including the donate link, open in your browser.\n\nFeeds and websites are run by third parties. Their own privacy policies apply.\n\nSHARING\nArticles and feeds only leave the app when you share, email or export them yourself.\n\nDELETING YOUR DATA\nDeleting a feed also removes its articles. Favorites stay until you remove them. Uninstalling the app or clearing its data removes everything from your device. Backups in your Google account are managed there.\n\nCONTACT\nBugfish, contact information: https://bugfish.eu</string>
 
     <!-- About (developer edits these) -->
     <string name="about_app_tagline">A clean, advanced RSS reader.</string>
+    <string name="about_ai_note">This app is fully AI-coded. It may contain hidden bugs or security problems, so please keep backups of important data.</string>
     <string name="about_version">Version %1$s</string>
     <string name="about_developer_header">Bugfish</string>
     <string name="about_developer_name">Jan-Maurice Dahlmanns</string>
-    <string name="about_developer_info">Thank you for using our services. Please do not hesitate to report any bugs or issues to us via email.</string>
-    <string name="about_contact">app-dev@trainfish.com</string>
-    <string name="about_website">https://trainfish.com</string>
+    <string name="about_developer_info">Thank you for using our services. Please do not hesitate to report any bugs or issues to us.</string>
+    <string name="about_contact">Contact: Bugfish</string>
+    <string name="about_website">Contact information: https://bugfish.eu</string>
+    <string name="donate_url" translatable="false">https://bugfish.eu/donate</string>
 
     <!-- Connectivity / security -->
     <string name="no_connection">No internet connection</string>
@@ -132,12 +135,6 @@
     <string name="offline_validate">You\'re offline — connect to the internet to add a feed</string>
     <string name="blocked_link">This link was blocked for your safety</string>
     <string name="web_load_error">Couldn\'t load the page</string>
-
-    <!-- Pro upgrade -->
-    <string name="pro_dialog_title">Upgrade to Pro</string>
-    <string name="pro_dialog_message">The free version is limited to %1$d sources.\n\nGet \"RSS Reader Advanced Pro\" on Google Play for unlimited sources.</string>
-    <string name="pro_get">Get Pro</string>
-    <string name="pro_later">Not now</string>
 
     <!-- content descriptions -->
     <string name="cd_favorite">Favorite</string>

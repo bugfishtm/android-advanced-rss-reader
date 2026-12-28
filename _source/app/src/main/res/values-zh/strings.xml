@@ -38,7 +38,6 @@
     <string name="opml_imported">已导入 %1$d 个新订阅源</string>
     <string name="opml_import_none">该文件中没有找到新的订阅源</string>
     <string name="opml_import_failed">无法读取该 OPML 文件</string>
-    <string name="opml_import_limited">已导入 %1$d 个订阅源。免费版限制为 %2$d 个——升级 Pro 可无限添加。</string>
 
     <!-- All items -->
     <string name="sort_by">排序：</string>
@@ -99,6 +98,8 @@
     <string name="setting_push_sub">当后台刷新发现新文章时显示通知</string>
     <string name="setting_interval">刷新间隔</string>
     <string name="setting_about">关于此应用</string>
+    <string name="setting_donate">捐赠</string>
+    <string name="setting_donate_sub">支持此应用或公益事业: https://bugfish.eu/donate</string>
     <string name="notif_permission_needed">允许通知以接收新文章提醒</string>
 
     <!-- Notifications -->
@@ -114,6 +115,7 @@
 
     <!-- About -->
     <string name="about_app_tagline">简洁而强大的 RSS 阅读器。</string>
+    <string name="about_ai_note">此应用完全由 AI 编写。可能存在隐藏的错误或安全问题，请备份重要数据。</string>
     <string name="about_version">版本 %1$s</string>
     <string name="about_developer_header">开发者</string>
 
@@ -124,12 +126,6 @@
     <string name="offline_validate">您已离线——请连接网络后再添加订阅源</string>
     <string name="blocked_link">为保护您的安全，此链接已被拦截</string>
     <string name="web_load_error">无法加载页面</string>
-
-    <!-- Pro upgrade -->
-    <string name="pro_dialog_title">升级到 Pro</string>
-    <string name="pro_dialog_message">免费版最多可添加 %1$d 个订阅源。\n\n在 Google Play 获取“RSS Reader Advanced Pro”即可无限添加。</string>
-    <string name="pro_get">获取 Pro</string>
-    <string name="pro_later">暂不</string>
 
     <!-- content descriptions -->
     <string name="cd_favorite">收藏</string>

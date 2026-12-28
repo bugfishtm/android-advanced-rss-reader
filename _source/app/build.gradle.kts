@@ -44,35 +44,15 @@ android {
     }
 
     defaultConfig {
-        applicationId = "de.bugfish.rssreaderadvanced"
+        // Id and version suffix of the former Pro build, so it keeps getting updates.
+        applicationId = "de.bugfish.rssreaderadvanced.pro"
         minSdk = 24
         targetSdk = 36
         versionCode = appVersionCode
-        versionName = "1.0.1"
+        versionName = "1.0.2"
+        versionNameSuffix = "-pro"
 
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
-    }
-
-    buildFeatures {
-        buildConfig = true
-    }
-
-    // Two product flavours from one codebase:
-    //   free -> applicationId de.bugfish.rssreaderadvanced     (FREE_VERSION = true)
-    //   pro  -> applicationId de.bugfish.rssreaderadvanced.pro (FREE_VERSION = false)
-    flavorDimensions += "tier"
-    productFlavors {
-        create("free") {
-            dimension = "tier"
-            // no suffix – this is the base application id
-            buildConfigField("boolean", "FREE_VERSION", "true")
-        }
-        create("pro") {
-            dimension = "tier"
-            applicationIdSuffix = ".pro"
-            versionNameSuffix = "-pro"
-            buildConfigField("boolean", "FREE_VERSION", "false")
-        }
     }
 
     signingConfigs {

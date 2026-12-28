@@ -35,7 +35,6 @@
     <string name="opml_imported">%1$d nya flöden importerade</string>
     <string name="opml_import_none">Inga nya flöden hittades i filen</string>
     <string name="opml_import_failed">Det gick inte att läsa OPML-filen</string>
-    <string name="opml_import_limited">%1$d flöden importerade. Gratisversionen är begränsad till %2$d — skaffa Pro för obegränsat.</string>
 
     <string name="sort_by">Sortera:</string>
     <string name="filter_by">Källa:</string>
@@ -91,6 +90,8 @@
     <string name="setting_push_sub">Visa en avisering när bakgrundsuppdateringen hittar nya artiklar</string>
     <string name="setting_interval">Uppdateringsintervall</string>
     <string name="setting_about">Om den här appen</string>
+    <string name="setting_donate">Donera</string>
+    <string name="setting_donate_sub">Stöd den här appen eller goda ändamål: https://bugfish.eu/donate</string>
     <string name="notif_permission_needed">Tillåt aviseringar för att få meddelanden om nya artiklar</string>
 
     <string name="channel_new_items">Nya artiklar</string>
@@ -104,6 +105,7 @@
     <string name="privacy">Integritet</string>
 
     <string name="about_app_tagline">En ren och avancerad RSS-läsare.</string>
+    <string name="about_ai_note">Den här appen är helt kodad av AI. Den kan innehålla dolda buggar eller säkerhetsproblem, så säkerhetskopiera viktiga data.</string>
     <string name="about_version">Version %1$s</string>
     <string name="about_developer_header">Utvecklare</string>
 
@@ -114,10 +116,6 @@
     <string name="blocked_link">Den här länken blockerades för din säkerhet</string>
     <string name="web_load_error">Det gick inte att läsa in sidan</string>
 
-    <string name="pro_dialog_title">Uppgradera till Pro</string>
-    <string name="pro_dialog_message">Gratisversionen är begränsad till %1$d källor.\n\nSkaffa \"RSS Reader Advanced Pro\" på Google Play för obegränsade källor.</string>
-    <string name="pro_get">Skaffa Pro</string>
-    <string name="pro_later">Inte nu</string>
 
     <string name="cd_favorite">Favorit</string>
     <string name="cd_add">Lägg till källa</string>

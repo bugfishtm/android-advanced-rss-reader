@@ -9,8 +9,6 @@ import android.text.TextUtils;
 import java.util.ArrayList;
 import java.util.List;
 
-import de.bugfish.rssreaderadvanced.AppConfig;
-
 /** Single entry point for all persistence (sources, items, favorites). */
 public class RssRepository {
 
@@ -20,9 +18,6 @@ public class RssRepository {
     public static final int SORT_TITLE_ASC = 2;
     public static final int SORT_SOURCE_ASC = 3;
 
-    /** addSource() result: refused because the free-build source cap is reached. */
-    public static final long ADD_LIMIT_REACHED = -2;
-
     private final DbHelper helper;
 
     public RssRepository(Context context) {
@@ -31,17 +26,8 @@ public class RssRepository {
 
     // ----------------------------------------------------------------- sources
 
-    /**
-     * @return new source id; {@link #ADD_LIMIT_REACHED} if the free-build cap is
-     * reached; or -1 if the URL already exists / failed.
-     *
-     * <p>The cap is enforced here, at the single insertion chokepoint, so it
-     * cannot be bypassed by any caller (catalogue, custom feed, or OPML import).
-     */
+    /** @return new source id, or -1 if the URL already exists / failed. */
     public long addSource(String name, String url) {
-        if (AppConfig.FREE_VERSION && getSourceCount() >= AppConfig.FREE_MAX_SOURCES) {
-            return ADD_LIMIT_REACHED;
-        }
         ContentValues v = new ContentValues();
         v.put(DbHelper.C_S_NAME, name);
         v.put(DbHelper.C_S_URL, url);
