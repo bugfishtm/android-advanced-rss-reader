@@ -9,6 +9,10 @@ A clean, modern Android RSS/Atom feed reader with favorites, search, and backgro
 
 RSS Reader Advanced is a ready-to-use Android Studio project designed to deliver a fast, clean RSS/Atom feed reader. The app lets you subscribe to any number of feeds as sources, browse every article in one combined list, star items as favorites, and search across your articles. It also includes handy extras such as OPML import/export, mark-all-as-read, predefined feeds to get started quickly, background refresh with notifications, dark mode, and localization into many languages. From a single codebase it builds two product flavours — a free (Lite) build and an unlimited Pro build — which you can compile into finished `.apk` files. All you need is Android Studio installed on your system, and you can quickly make the necessary changes.
 
+### Installation and Updates
+
+You don't need to compile the project to use the app. RSS Reader Advanced is available in the [Suitefish Store](https://store.suitefish.com), a free software store without ads or tracking. Install it with the Suitefish app for Android, which also finds and installs updates, or download the APK from the store website. The [Downloads Section](./download.html) explains both ways step by step.
+
 ### Requirements
 
 - **Android Studio**: This software is developed using Android Studio. We recommend using this development environment to modify the source code and compile the project. You can import the source folder into Android Studio to get started.

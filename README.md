@@ -9,6 +9,18 @@ RSS Reader Advanced is a clean, modern Android RSS/Atom feed reader built as a r
 
 ![Screenshot](./_screenshots/demo3.png)
 
+### Installation and Updates
+
+You don't need to compile the project to use the app. RSS Reader Advanced is available in the [Suitefish Store](https://store.suitefish.com), a free software store without ads or tracking. There are two ways to install it from there:
+
+- **Suitefish app for Android (recommended)**: Install the [Suitefish client](https://store.suitefish.com/#android) (Android 7.0 or newer) and keep the default server. Tap "Sync catalog" in the Store tab, open RSS Reader Advanced and tap "Download & install". For updates, tap "Check for updates" in the Installed tab. If a newer version is available, the app is marked with "Update": open it, tap "Update", and the client downloads and installs it for you.
+- **Store website**: Open the [RSS Reader Advanced store page](https://store.suitefish.com/item.php?id=8) on your device, download the APK and open it. The website does not update installed apps, so use the Suitefish app if you want to be shown new versions.
+
+Android asks you to allow installs from this source the first time, and to confirm each installation or update.
+
+> [!NOTE]
+> The store provides the unlimited **Pro** build. It has its own App-ID (`de.bugfish.rssreaderadvanced.pro`), so it installs next to the free (Lite) build instead of replacing it, and store updates only apply to the Pro build.
+
 ### Requirements for Compilation
 
 This software is developed using Android Studio, and we recommend using this development environment to modify the source code and compile the project. You can simply import the source folder into Android Studio.
